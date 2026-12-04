@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Présentation :: Linux expérience</title>
+    <link rel="canonical" href="https://jacquelincharbonnel.github.io/linux_experience/git/2026/presentation.html">
+    <meta name="generator" content="Antora 3.2.0">
+    <link rel="stylesheet" href="../../_/css/site.css">
+<!-- reference des feuilles de styles supplémentaires -->
+<link rel="stylesheet" href="../../_/css/layout.css">
+<link rel="stylesheet" href="../../_/css/content.css">
+
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://jacquelincharbonnel.github.io/linux_experience">Linux expérience</a>
+  <!-- suppression du burger du bandeau
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+-->      
+    </div>
+<!-- suppression des boutons du bandeau
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+      </div>
+    </div>
+-->
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="git" data-version="2026">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="index.html">Git</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item is-current-page" data-depth="1">
+    <a class="nav-link" href="presentation.html">Présentation</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Cas d&#8217;usage</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Projet personnel local</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="cas1.html">cas élémentaire</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="cas2.html">cas évolué</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas3.html">Projet collaboratif local</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas4.html">Projet personnel distribué</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas5.html">Projet collaboratif distribué</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Git</span>
+    <span class="version">2026</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="index.html">Git</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../linux/2026/index.html">Linux</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../linux/2026/index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../../uatl_linux/2026/index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Git</a></li>
+    <li><a href="presentation.html">Présentation</a></li>
+  </ul>
+</nav>
+<!-- supression de "edit this page"
+  <div class="edit-this-page"><a href="file:///home/jaclin/antora_components/git/./modules/ROOT/pages/presentation.adoc">Edit this Page</a></div>
+-->
+</div>
+  <!-- ajout de la date de modification -->
+     <div class="lastmodify"> modifié le <span id="lastmodify"/> </div>
+  <!-- fin ajout -->
+  <div class="content">
+<aside class="toc sidebar" data-title="Plan" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Présentation</h1>
+<div class="sect1">
+<h2 id="_aperçu"><a class="anchor" href="#_aperçu"></a>1. Aperçu</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><code>git</code> conserve la chronologie des modifications d&#8217;un ensemble de fichiers,
+ce qui permet d&#8217;en retrouver les versions antérieures,
+d&#8217;avoir un historiques de l&#8217;enchainement des modifications effectuées, etc.
+Il permet à plusieurs personnes de travailler simultanément sur un ensemble de fichiers,
+où chacun modifie sa copie de travail locale,
+et fusionne quand il le souhaite son travail avec ceux de ses collaborateurs.</p>
+</div>
+<div class="paragraph">
+<p>Il est difficile de décrire l&#8217;utilisation de <code>git</code> sans fixer d&#8217;abord un cadre de travail,
+car l&#8217;outil est puissant et riche de nombreuses fonctionnalités.
+Avant d&#8217;utiliser <code>git</code> pour gérer les fichiers d&#8217;un projet,
+il convient donc de réfléchir
+à la façon dont les gens vont collaborer.
+Les réponses aux questions ci-dessous orienteront la façon d&#8217;utiliser l&#8217;outil :</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>quel est le nombre de contributeurs (1, 2, 3, ou plusieurs milliers ?)</p>
+</li>
+<li>
+<p>à quelle fréquence les contributions sont attendues (quelques modifications hebdomadaires, des milliers de patchs quotidiens ?)</p>
+</li>
+<li>
+<p>quel est le <em>workflow</em> souhaité (qui peut modifier ? y a-t-il des modérateurs ?)</p>
+</li>
+<li>
+<p>un référentiel central est-il souhaité ?</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Toutes ces questions et bien d&#8217;autres influent sur la manière dont les personnes vont
+contribuer au projet,
+et déterminent donc la façon d&#8217;utiliser <code>git</code>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_contexte_dusage"><a class="anchor" href="#_contexte_dusage"></a>2. Contexte d&#8217;usage</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Git fonctionne très bien pour des fichiers texte (code source, fichiers de configuration, documentation textuelle, etc.)
+car il peut suivre les différences ligne par ligne.
+Il est conçu pour ça, c&#8217;est là qu&#8217;il excelle.</p>
+</div>
+<div class="paragraph">
+<p>Il s&#8217;en sort avec des fichiers binaires légers (pdf, petites images,  etc.), bien qu&#8217;il ne soit pas fait pour cela.
+En effet, il ne peut pas suivre les modifications de façon atomique sur ces types de fichiers.
+Il les gère alors globalement,
+en les réécrivant entièrement à chaque modification.</p>
+</div>
+<div class="paragraph">
+<p>Enfin, pour de très gros fichiers binaires (comme des vidéos, des fichiers de base de données, des archives <code>.zip</code> et <code>.tar</code>, etc.), ce n&#8217;est pas l&#8217;outil adapté.</p>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p class="center">
+  <span style="font-size: 0.9em;">
+    <a href="https://jacquelincharbonnel.github.io/">Jacquelin Charbonnel</a>
+    <!-- &nbsp; &mdash; &nbsp; -->
+    &nbsp;
+    &copy;Creative Commons BY-NC-SA 4.0
+  </span>
+  </p>
+</footer>
+
+<script>
+var myDate = new Date(document.lastModified);
+myNewDate = new Intl.DateTimeFormat(
+            undefined,
+            {year: "numeric", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit"}
+        )
+        .format(myDate).replace(/\./g, '-');
+document.getElementById("lastmodify").innerHTML = myNewDate ;
+</script>
+
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script async src="../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>

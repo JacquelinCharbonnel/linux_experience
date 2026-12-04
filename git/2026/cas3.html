@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projet collaboratif local :: Linux expérience</title>
+    <link rel="canonical" href="https://jacquelincharbonnel.github.io/linux_experience/git/2026/cas3.html">
+    <meta name="generator" content="Antora 3.2.0">
+    <link rel="stylesheet" href="../../_/css/site.css">
+<!-- reference des feuilles de styles supplémentaires -->
+<link rel="stylesheet" href="../../_/css/layout.css">
+<link rel="stylesheet" href="../../_/css/content.css">
+
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://jacquelincharbonnel.github.io/linux_experience">Linux expérience</a>
+  <!-- suppression du burger du bandeau
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+-->      
+    </div>
+<!-- suppression des boutons du bandeau
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+      </div>
+    </div>
+-->
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="git" data-version="2026">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="index.html">Git</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="presentation.html">Présentation</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Cas d&#8217;usage</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Projet personnel local</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="cas1.html">cas élémentaire</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="cas2.html">cas évolué</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item is-current-page" data-depth="2">
+    <a class="nav-link" href="cas3.html">Projet collaboratif local</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas4.html">Projet personnel distribué</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas5.html">Projet collaboratif distribué</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Git</span>
+    <span class="version">2026</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="index.html">Git</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../linux/2026/index.html">Linux</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../linux/2026/index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../../uatl_linux/2026/index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Git</a></li>
+    <li>Cas d&#8217;usage</li>
+    <li><a href="cas3.html">Projet collaboratif local</a></li>
+  </ul>
+</nav>
+<!-- supression de "edit this page"
+  <div class="edit-this-page"><a href="file:///home/jaclin/antora_components/git/./modules/ROOT/pages/cas3.adoc">Edit this Page</a></div>
+-->
+</div>
+  <!-- ajout de la date de modification -->
+     <div class="lastmodify"> modifié le <span id="lastmodify"/> </div>
+  <!-- fin ajout -->
+  <div class="content">
+<aside class="toc sidebar" data-title="Plan" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Projet collaboratif local</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Il s&#8217;agit ici de travailler à plusieurs sur un projet :
+rediger un aide-mémoire pour utiliser git.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_clonage_dun_dépôt_distant_en_local"><a class="anchor" href="#_clonage_dun_dépôt_distant_en_local"></a>1. Clonage d&#8217;un dépôt distant en local</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Cette opération est à réaliser quelque part dans son homedir.
+Elle consiste à créer un clone du dépôt distant.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git clone data:/tmp/tutogit.git</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>L&#8217;opération crée sur le poste de travail un nouveau répertoire <code>tutogit.git</code>.
+On le reconnait car il contient un répertoire caché <code>.git</code>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_ajout_dun_fichier_au_projet"><a class="anchor" href="#_ajout_dun_fichier_au_projet"></a>2. Ajout d&#8217;un fichier au projet</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_créer_le_fichier"><a class="anchor" href="#_créer_le_fichier"></a>2.1. Créer le fichier</h3>
+<div class="paragraph">
+<p>Chacun crée, dans son propre dépôt, un fichier portant son nom, et contenant quelques lignes de texte expliquant l&#8217;une des sous-commandes de git
+(<code>git clone</code>, <code>git commit</code>, <code>git status</code>, etc.).
+Par exemple, Alice crée un fichier <code>alice.txt</code>, et rédige quelques lignes.</p>
+</div>
+<div class="paragraph">
+<p>Puis elle ajoute ce fichier au projet :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git add alice.txt</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>En effet, placer un fichier dans le dossier n&#8217;est pas suffisant pour qu&#8217;il soit intégré au projet.
+On doit l&#8217;ajouter explicitement, avec la commande <code>git add</code>.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_obtenir_létat_de_la_copie_de_travail"><a class="anchor" href="#_obtenir_létat_de_la_copie_de_travail"></a>2.2. Obtenir l&#8217;état de la copie de travail</h3>
+<div class="paragraph">
+<p>Pour obtenir un aperçu du dépôt local :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_créer_un_cliché_ou_commit_snaphot"><a class="anchor" href="#_créer_un_cliché_ou_commit_snaphot"></a>2.3. Créer un <em>cliché</em> (ou <em>commit</em>, <em>snaphot</em>)</h3>
+<div class="paragraph">
+<p>Chacun crée ensuite un point d&#8217;étape local :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git commit -a -m "ajout du tuto sur git clone"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Pour suivre l&#8217;évolution de l&#8217;état de la copie de travail :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+<div class="admonitionblock important">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-important" title="Important"></i>
+</td>
+<td class="content">
+Jusqu&#8217;ici, toutes les manips n&#8217;ont eu qu&#8217;un effet local.
+Le dépot distant est inchangé
+(les fichiers sur le serveur sont intacts).
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_envoyer_le_cliché_dans_le_dépôt_distant"><a class="anchor" href="#_envoyer_le_cliché_dans_le_dépôt_distant"></a>2.4. Envoyer le cliché dans le dépôt distant</h3>
+<div class="paragraph">
+<p>Chacun pousse ensuite son commit sur le serveur :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git push</code></pre>
+</div>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Il se peut que cette commande pose problème, par exemple
+si le dépôt local n&#8217;est plus synchonisé avec le dépôt distant.
+Dans ce cas, il faut d&#8217;abord mettre à jour le dépôt local avant de pousser :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git pull   # tirer les fichiers du dépôt distant
+$ git push   # pousser les fichiers du dépôt lolcal</code></pre>
+</div>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>Pour voir ce qu&#8217;il s&#8217;est passé :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git log
+$ ls</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_modification_de_son_fichier"><a class="anchor" href="#_modification_de_son_fichier"></a>3. Modification de son fichier</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Chacun prend connaissance du contenu du dépôt et fait ses remarques.
+Puis, pour en tenir compte, chacun apporte des modifications sur son texte,
+puis crée un commit,
+puis pousse le tout dans le dépôt distant.</p>
+</div>
+<div class="paragraph">
+<p>Chacun récupère ensuite en local l&#8217;ensemble des versions modifiées.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_création_collaborative_dun_fichier"><a class="anchor" href="#_création_collaborative_dun_fichier"></a>4. Création collaborative d&#8217;un fichier</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Il s&#8217;agit maintenant de réaliser l&#8217;aide-mémoire en 1 fichier unique.</p>
+</div>
+<div class="sect2">
+<h3 id="_etape_1"><a class="anchor" href="#_etape_1"></a>4.1. Etape #1</h3>
+<div class="paragraph">
+<p>Pour éviter d&#8217;avoir trop de conflits,
+l&#8217;un des contributeurs va faire une version initiale de ce fichier,
+avec, pour contenu, simplement
+les titres de paragraphe, classés alphabétiquement :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-none hljs">1. git add
+
+2. git branch
+
+3. git clone
+
+4. git checkout
+
+5. git commit
+
+6. git init
+
+7. git log
+
+8. git merge
+
+9. git pull
+
+10. git push
+
+11. git status
+
+12. git switch</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>qu&#8217;il pousse dans le dépôt distant.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_etape_2"><a class="anchor" href="#_etape_2"></a>4.2. Etape #2</h3>
+<div class="paragraph">
+<p>Les autres :</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>tirent le contenu du dépôt distant,</p>
+</li>
+<li>
+<p>rédigent leur §,</p>
+</li>
+<li>
+<p>poussent dans le dépot distant.</p>
+</li>
+</ul>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Ici, le risque de conflit est fort,
+car plusieurs personnes peuvent avoir modifié les mêmes lignes de ce fichier.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>Les conflits doivent être résolus manuellement.</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p class="center">
+  <span style="font-size: 0.9em;">
+    <a href="https://jacquelincharbonnel.github.io/">Jacquelin Charbonnel</a>
+    <!-- &nbsp; &mdash; &nbsp; -->
+    &nbsp;
+    &copy;Creative Commons BY-NC-SA 4.0
+  </span>
+  </p>
+</footer>
+
+<script>
+var myDate = new Date(document.lastModified);
+myNewDate = new Intl.DateTimeFormat(
+            undefined,
+            {year: "numeric", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit"}
+        )
+        .format(myDate).replace(/\./g, '-');
+document.getElementById("lastmodify").innerHTML = myNewDate ;
+</script>
+
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script async src="../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>

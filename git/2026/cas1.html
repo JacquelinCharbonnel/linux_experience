@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projet personnel local (élémentaire) :: Linux expérience</title>
+    <link rel="canonical" href="https://jacquelincharbonnel.github.io/linux_experience/git/2026/cas1.html">
+    <meta name="generator" content="Antora 3.2.0">
+    <link rel="stylesheet" href="../../_/css/site.css">
+<!-- reference des feuilles de styles supplémentaires -->
+<link rel="stylesheet" href="../../_/css/layout.css">
+<link rel="stylesheet" href="../../_/css/content.css">
+
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://jacquelincharbonnel.github.io/linux_experience">Linux expérience</a>
+  <!-- suppression du burger du bandeau
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+-->      
+    </div>
+<!-- suppression des boutons du bandeau
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+      </div>
+    </div>
+-->
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="git" data-version="2026">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="index.html">Git</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="presentation.html">Présentation</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Cas d&#8217;usage</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Projet personnel local</span>
+<ul class="nav-list">
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="cas1.html">cas élémentaire</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="cas2.html">cas évolué</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas3.html">Projet collaboratif local</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas4.html">Projet personnel distribué</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas5.html">Projet collaboratif distribué</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Git</span>
+    <span class="version">2026</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="index.html">Git</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../linux/2026/index.html">Linux</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../linux/2026/index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../../uatl_linux/2026/index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Git</a></li>
+    <li>Cas d&#8217;usage</li>
+    <li>Projet personnel local</li>
+    <li><a href="cas1.html">cas élémentaire</a></li>
+  </ul>
+</nav>
+<!-- supression de "edit this page"
+  <div class="edit-this-page"><a href="file:///home/jaclin/antora_components/git/./modules/ROOT/pages/cas1.adoc">Edit this Page</a></div>
+-->
+</div>
+  <!-- ajout de la date de modification -->
+     <div class="lastmodify"> modifié le <span id="lastmodify"/> </div>
+  <!-- fin ajout -->
+  <div class="content">
+<aside class="toc sidebar" data-title="Plan" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Projet personnel local (élémentaire)</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Il s&#8217;agit ici de se faire la main avec les commandes <code>git</code> de base
+sur un projet personnel sur la machine locale.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_définir_son_identité"><a class="anchor" href="#_définir_son_identité"></a>1. Définir son identité</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On définit le nom et l&#8217;email que git utilisera pour référencer nos actions.
+Cela est à faire une seule fois par machine.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git config --global user.name "Alice De L. Carroll"
+$ git config --global user.email alice@pays.des.merveilles</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_initialisation_dun_dépôt"><a class="anchor" href="#_initialisation_dun_dépôt"></a>2. Initialisation d&#8217;un dépôt</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On crée un répertoire pour les fichiers du projet,
+et on en fait un dépôt git :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ mkdir mon_projet
+$ cd mon_projet
+$ git init</code></pre>
+</div>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+On reconnait un dépôt git par la présence d&#8217;un répertoire caché <code>.git</code>.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>Pour obtenir l&#8217;état du dépôt à l&#8217;instant t :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>On crée ensuite dans ce répertoire un fichier <code>mon_fichier.txt</code>.
+On consulte ensuite l&#8217;état du dépôt :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>On constate que bien que ce fichier soit localisé dans le répertoire du projet, il n&#8217;en fait pas partie.
+On l&#8217;ajoute alors :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git add mon_fichier.txt</code></pre>
+</div>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+En effet, placer un fichier dans le répertoire n&#8217;est pas suffisant pour qu&#8217;il soit intégré  au projet.
+On doit l&#8217;ajouter explicitement, avec la commande <code>git add</code>.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>On consulte ensuite l&#8217;état du dépôt :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>et on constate maintenant que le fichier fait partie du projet.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_création_dun_cliché_ou_commit_snapshot"><a class="anchor" href="#_création_dun_cliché_ou_commit_snapshot"></a>3. Création d&#8217;un <em>cliché</em> (ou <em>commit</em>, <em>snapshot</em>)</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Une fois satisfait du fichier, on crée un point d&#8217;étape :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git commit -am "mon premier commit"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Le point d&#8217;étape correspond à un état satisfaisant du projet à l&#8217;instant t.
+On pourra revenir à tout moment à ce point d&#8217;étape.</p>
+</div>
+<div class="paragraph">
+<p>Pour suivre l&#8217;évolution de l&#8217;état du dépôt :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Pour voir ce qu&#8217;il s&#8217;est passé :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git log
+commit 5cbf411591ea23d4b15e7c898c17f7e1fe52071f (HEAD -&gt; trunk) <i class="conum" data-value="1"></i><b>(1)</b>
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sun May 25 09:32:02 2025 +0200
+
+    mon premier commit</code></pre>
+</div>
+</div>
+<div class="colist arabic">
+<table>
+<tr>
+<td><i class="conum" data-value="1"></i><b>1</b></td>
+<td>cette ligne contient l&#8217;identifiant du commit (5cbf411591&#8230;&#8203;).
+<code>HEAD</code> signifie que ce commit est le commit courant.</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_modification_du_projet"><a class="anchor" href="#_modification_du_projet"></a>4. Modification du projet</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On poursuit le travail sur le projet.
+Pour cela, on modifie le contenu du fichier <code>mon_fichier.txt</code> en modifiant, ajoutant ou supprimant des lignes.
+On visualise les différences apportées avec :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git diff</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Puis on crée un nouveau fichier <code>mon_second_fichier.txt</code>.
+On consulte ensuite l&#8217;état du dépôt :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>On ajoute ce nouveau fichier au projet :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git add mon_second_fichier.txt</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Puis on crée un nouveau commit :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git commit -am "rectifications et nouveau fichier"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>On fait le bilan :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status
+$ git log</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_voyager_dans_le_temps"><a class="anchor" href="#_voyager_dans_le_temps"></a>5. Voyager dans le temps</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Consulter l&#8217;historique du projet :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git log
+commit 09e4e18f46ab239c344866c917c74f77c61d8b0a (HEAD, trunk)
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sat Sep 14 12:29:44 2024 +0200
+
+        ce commentaire est informatif
+
+commit 11d2974a82dd76e48df050f5f3788e674335b931
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sat Sep 14 12:29:08 2024 +0200
+
+    ce commentaire est utile
+
+commit 701e7559d9ee2fe4f08061d63198391daec2e484 (idée)
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sat Sep 14 12:27:56 2024 +0200
+
+    ce commentaire est judicieux</code></pre>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_récupérer_un_fichier"><a class="anchor" href="#_récupérer_un_fichier"></a>5.1. Récupérer un fichier</h3>
+<div class="paragraph">
+<p>Dans notre répertoire de travail, on efface par mégarde un fichier du projet :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ rm mon_fichier.txt</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>On contate qu&#8217;on a fait une bourde :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ ls
+
+$ git status
+Modifications qui ne seront pas validées :
+        supprimé :        mon_fichier.txt</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>git</code> permet de récupèrer le fichier effacé :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git checkout mon_fichier.txt</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_revenir_à_un_point_détape_passé"><a class="anchor" href="#_revenir_à_un_point_détape_passé"></a>5.2. Revenir à un point d&#8217;étape passé</h3>
+<div class="paragraph">
+<p>On identifie le commit sur lequel on veut revenir :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git log</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>puis on remonte le temps :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git checkout 701e7559d9ee2fe4f08061d63198391daec2e484</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Les fichiers du projet situés dans le répertoire de travail sont maintenant
+dans l&#8217;état où ils étaient lors du commit passé.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git log --all
+commit 09e4e18f46ab239c344866c917c74f77c61d8b0a (trunk)
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sat Sep 14 12:29:44 2024 +0200
+
+        ce commentaire est informatif
+
+commit 11d2974a82dd76e48df050f5f3788e674335b931
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sat Sep 14 12:29:08 2024 +0200
+
+    ce commentaire est utile
+
+commit 701e7559d9ee2fe4f08061d63198391daec2e484 (HEAD) <i class="conum" data-value="1"></i><b>(1)</b>
+Author: Alice De L. Carroll &lt;alice@pays.des.merveilles&gt;
+Date:   Sat Sep 14 12:27:56 2024 +0200
+
+    ce commentaire est judicieux</code></pre>
+</div>
+</div>
+<div class="colist arabic">
+<table>
+<tr>
+<td><i class="conum" data-value="1"></i><b>1</b></td>
+<td>HEAD signifie que les fichiers projets du répertoire de travail correspondent
+à ce commit.</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_revenir_à_un_état_passé"><a class="anchor" href="#_revenir_à_un_état_passé"></a>6. Revenir à un état passé</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On souhaite inspecter le passé, sans envie de le modifier.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git checkout &lt;id-du-commit&gt;</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Cela restaure le projet à son état passé.</p>
+</div>
+<div class="paragraph">
+<p>Le retour vers le futur se fait par :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git checkout HEAD</code></pre>
+</div>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><code>git checkout</code> est la méthode historique pour voyager dans le temps, récupérer des f
+ichiers, etc.
+Cette profusion de fonctionalités peut prêter à confusion.
+C&#8217;est pourquoi d&#8217;autres commandes ont été introduites au fil du temps, pour clarifie
+r les choses :</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code>git switch</code> pour uniquement changer d&#8217;époque</p>
+</li>
+<li>
+<p><code>git restore</code> pour uniquement repêcher des fichiers d&#8217;une autre époque</p>
+</li>
+</ul>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p class="center">
+  <span style="font-size: 0.9em;">
+    <a href="https://jacquelincharbonnel.github.io/">Jacquelin Charbonnel</a>
+    <!-- &nbsp; &mdash; &nbsp; -->
+    &nbsp;
+    &copy;Creative Commons BY-NC-SA 4.0
+  </span>
+  </p>
+</footer>
+
+<script>
+var myDate = new Date(document.lastModified);
+myNewDate = new Intl.DateTimeFormat(
+            undefined,
+            {year: "numeric", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit"}
+        )
+        .format(myDate).replace(/\./g, '-');
+document.getElementById("lastmodify").innerHTML = myNewDate ;
+</script>
+
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script async src="../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>

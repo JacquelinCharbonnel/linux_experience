@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projet personnel local (évolué) :: Linux expérience</title>
+    <link rel="canonical" href="https://jacquelincharbonnel.github.io/linux_experience/git/2026/cas2.html">
+    <meta name="generator" content="Antora 3.2.0">
+    <link rel="stylesheet" href="../../_/css/site.css">
+<!-- reference des feuilles de styles supplémentaires -->
+<link rel="stylesheet" href="../../_/css/layout.css">
+<link rel="stylesheet" href="../../_/css/content.css">
+
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://jacquelincharbonnel.github.io/linux_experience">Linux expérience</a>
+  <!-- suppression du burger du bandeau
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+-->      
+    </div>
+<!-- suppression des boutons du bandeau
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+      </div>
+    </div>
+-->
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="git" data-version="2026">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="index.html">Git</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="presentation.html">Présentation</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Cas d&#8217;usage</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Projet personnel local</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="cas1.html">cas élémentaire</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="cas2.html">cas évolué</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas3.html">Projet collaboratif local</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas4.html">Projet personnel distribué</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="cas5.html">Projet collaboratif distribué</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Git</span>
+    <span class="version">2026</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="index.html">Git</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../linux/2026/index.html">Linux</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../linux/2026/index.html">2026</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../../uatl_linux/2026/index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Git</a></li>
+    <li>Cas d&#8217;usage</li>
+    <li>Projet personnel local</li>
+    <li><a href="cas2.html">cas évolué</a></li>
+  </ul>
+</nav>
+<!-- supression de "edit this page"
+  <div class="edit-this-page"><a href="file:///home/jaclin/antora_components/git/./modules/ROOT/pages/cas2.adoc">Edit this Page</a></div>
+-->
+</div>
+  <!-- ajout de la date de modification -->
+     <div class="lastmodify"> modifié le <span id="lastmodify"/> </div>
+  <!-- fin ajout -->
+  <div class="content">
+<aside class="toc sidebar" data-title="Plan" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Projet personnel local (évolué)</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Il s&#8217;agit ici de rédiger un rapport
+en s&#8217;appuyant sur des relecteurs qui donneront leur avis
+sur une version papier qui leur sera distribuée.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_initialisation_dun_dépôt"><a class="anchor" href="#_initialisation_dun_dépôt"></a>Initialisation d&#8217;un dépôt</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On crée un répertoire pour les fichiers du projet,
+et on en fait un dépôt git :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ mkdir mon_rapport
+$ cd mon_rapport
+$ git init</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_création_dune_première_version"><a class="anchor" href="#_création_dune_première_version"></a>Création d&#8217;une première version</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On crée ensuite dans ce répertoire un fichier <code>partie1.txt</code>.
+contenant 3 paragraphes :</p>
+</div>
+<div class="listingblock">
+<div class="title">fichier <code>partie1.txt</code></div>
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-none hljs">Le paragraphe n° 1
+blabla1
+blabla1
+
+Le paragraphe n° 2
+blabla2
+blabla2
+
+Le paragraphe n° 3
+blabla3
+blabla3</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>On est satisfait de cette première version.
+On crée donc un commit :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git status
+$ git add partie1.txt
+$ git status
+$ git commit -am "premier jet"
+$ git status</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Et on diffuse une version papier à son entourage pour relecture et avis.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_une_idée"><a class="anchor" href="#_une_idée"></a>Une idée</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Mais juste après avoir lâché la version initiale dans la nature, on a une idée d&#8217;amélioration :
+le §2 n&#8217;est pas à sa place, il vaudrait mieux le placer dans une seconde partie.
+Et on aimerait bien tester cette idée avant le retour des relecteurs.
+On va donc conserver la version diffusée, pour pouvoir la corriger en fonction des retours à venir.
+Et on va travailler notre idée dans une <em>branche</em> à part.
+On crée donc une branche <code>idée</code> :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git branch
+$ git branch idée
+$ git branch
+$ git switch idée
+$ git branch</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>et dans cette nouvelle branche, on applique notre idée :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ cp partie1.txt partie2.txt
+$ myedit partie1.txt <i class="conum" data-value="1"></i><b>(1)</b>
+$ myedit partie2.txt
+$ git add partie2.txt
+$ git commit -am "§2 déplacé en partie 2"</code></pre>
+</div>
+</div>
+<div class="colist arabic">
+<table>
+<tr>
+<td><i class="conum" data-value="1"></i><b>1</b></td>
+<td>remplacer <code>myedit</code> par l&#8217;éditeur de texte préféré</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_une_remarque_judicieuse_arrive"><a class="anchor" href="#_une_remarque_judicieuse_arrive"></a>Une remarque judicieuse arrive</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On obtient un premier retour d&#8217;un relecteur, qui conseille d&#8217;ajouter un 4ème paragraphe à la première partie.</p>
+</div>
+<div class="paragraph">
+<p>On revient donc à la version diffusée :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git switch master
+$ myedit partie1.txt
+$ git commit -am "sur les conseil de Gaston"</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_finir_lidée"><a class="anchor" href="#_finir_lidée"></a>Finir l&#8217;idée</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Il reste un paragraphe à écrire dans la partie 2.
+On repasse sur la branche à finir :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git switch idée
+$ myedit partie2.txt
+$ git commit -am "idée menée à terme"</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_version_2"><a class="anchor" href="#_version_2"></a>Version 2</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On a récupéré tous les retours des relecteurs, et effectué les modifs dans la branches master comme précédemment.
+On va maitenant appliquer notre idée (faite dans la branche idée) sur la branche master :</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ git switch master
+$ git merge idée</code></pre>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p class="center">
+  <span style="font-size: 0.9em;">
+    <a href="https://jacquelincharbonnel.github.io/">Jacquelin Charbonnel</a>
+    <!-- &nbsp; &mdash; &nbsp; -->
+    &nbsp;
+    &copy;Creative Commons BY-NC-SA 4.0
+  </span>
+  </p>
+</footer>
+
+<script>
+var myDate = new Date(document.lastModified);
+myNewDate = new Intl.DateTimeFormat(
+            undefined,
+            {year: "numeric", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit"}
+        )
+        .format(myDate).replace(/\./g, '-');
+document.getElementById("lastmodify").innerHTML = myNewDate ;
+</script>
+
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script async src="../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>
